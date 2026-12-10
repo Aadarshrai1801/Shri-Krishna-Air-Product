@@ -13,8 +13,7 @@ export const site = {
   // Phone shown on site, and WhatsApp number (digits only, with 91 country code)
   phone: "+91 87080 13298",
   whatsapp: "918708013298",
-  // TODO: real email
-  email: "info@example.com",
+  email: "shrikrishnaair@gmail.com",
 
   address: {
     // TODO: full street address and PIN code
