@@ -95,11 +95,4 @@ export const productPhoto: Record<string, Photo> = {
  * Stock cover photo per work-catalogue project (keyed by project slug), used
  * until the project has its own photos in `images` in projects.ts.
  */
-export const projectPhoto: Record<string, Photo> = {
-  "fabrication-unit-gas-line": u("1714504904786-b6732390b206", "Gas cutting on steel in a fabrication unit"),
-  "auto-workshop-compressor": u("1792792729268-259f15df376d", "Auto repair workshop with vehicle lifts"),
-  "factory-screw-compressor": u("1777464375799-768774f30542", "Factory floor with production machinery"),
-  "packaging-line-pneumatics": u("1745420052527-a75fcc6aba58", "Automated bottle filling and packaging line"),
-  "hospital-gas-manifold": u("1526139506140-315ac793b9cf", "Row of gas cylinders in a manifold room"),
-  "tyre-shop-tools": u("1675034743372-672c3c3f8377", "Tyre shop with stacked tyres and tools"),
-};
+export const projectPhoto: Record<string, Photo> = {};

@@ -2,10 +2,11 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, Gauge, ShieldCheck, Wrench, type LucideIcon } from "lucide-react";
 import { home } from "@/data/home";
-import { blurProps, media } from "@/data/media";
+import { blurProps, media, projectPhoto } from "@/data/media";
 import { services } from "@/data/services";
 import { projects } from "@/data/projects";
 import { CallButton, WhatsAppButton } from "@/components/Buttons";
+import { MediaImage } from "@/components/MediaImage";
 
 /* ── shared bits ───────────────────────────────────────────────── */
 
@@ -189,15 +190,27 @@ export function WorkBand() {
         </div>
         <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {recent.map((p) => (
-            <article key={p.slug} className="group relative flex min-h-56 flex-col rounded-xl bg-white p-6 transition-colors hover:bg-mist">
-              <p className="nameplate text-slate-500">{formatDate(p.date)}</p>
-              <h3 className="mt-3 text-lg leading-snug font-medium text-brand-900 transition-colors group-hover:text-accent-600">
-                <Link href="/work" className="after:absolute after:inset-0">{p.title}</Link>
-              </h3>
-              <p className="nameplate mt-auto flex items-center gap-2 pt-4 text-slate-500">
-                {p.location}
-                {p.sample && <span className="rounded bg-slate-100 px-1.5 py-0.5 text-slate-600">Sample</span>}
-              </p>
+            <article key={p.slug} className="group relative flex flex-col overflow-hidden rounded-xl bg-white transition-colors hover:bg-mist">
+              <div className="relative aspect-[16/10] overflow-hidden">
+                <MediaImage
+                  src={p.images[0]}
+                  stock={projectPhoto[p.slug]}
+                  alt={p.title}
+                  category={p.category}
+                  sizes="(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw"
+                  className="transition-transform duration-300 group-hover:scale-[1.03]"
+                />
+              </div>
+              <div className="flex flex-1 flex-col p-5">
+                <p className="nameplate text-slate-500">{formatDate(p.date)}</p>
+                <h3 className="mt-2 text-lg leading-snug font-medium text-brand-900 transition-colors group-hover:text-accent-600">
+                  <Link href="/work" className="after:absolute after:inset-0">{p.title}</Link>
+                </h3>
+                <p className="nameplate mt-auto flex items-center gap-2 pt-4 text-slate-500">
+                  {p.location}
+                  {p.sample && <span className="rounded bg-slate-100 px-1.5 py-0.5 text-slate-600">Sample</span>}
+                </p>
+              </div>
             </article>
           ))}
         </div>

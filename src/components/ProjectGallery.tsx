@@ -103,12 +103,13 @@ function Lightbox({ project, onClose }: { project: Project; onClose: () => void 
 export function ProjectGallery({ projects }: { projects: Project[] }) {
   const [category, setCategory] = useState<CategoryId | "all">("all");
   const [open, setOpen] = useState<Project | null>(null);
+  const availableCategories = categoryList.filter((c) => projects.some((p) => p.category === c.id));
   const list = category === "all" ? projects : projects.filter((p) => p.category === category);
 
   return (
     <>
       <div className="flex flex-wrap gap-2" role="group" aria-label="Filter by category">
-        {[{ id: "all" as const, short: "All work" }, ...categoryList].map((c) => (
+        {[{ id: "all" as const, short: "All work" }, ...availableCategories].map((c) => (
           <button
             key={c.id}
             type="button"

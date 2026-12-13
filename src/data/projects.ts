@@ -1,10 +1,8 @@
 import type { CategoryId } from "./categories";
 
 // ─────────────────────────────────────────────────────────────
-//  Work catalogue (past jobs).
-//  These entries are SAMPLES (sample: true shows a "Sample" badge on the
-//  site). Replace them with real jobs: put photos in /public/images/projects
-//  and list them in `images`, then remove `sample: true`.
+//  Work catalogue (recent works).
+//  Photos live in /public/images/projects/.
 // ─────────────────────────────────────────────────────────────
 
 export type Project = {
@@ -21,63 +19,46 @@ export type Project = {
 
 export const projects: Project[] = [
   {
-    slug: "fabrication-unit-gas-line",
-    title: "Oxygen & LPG pipeline for a fabrication unit",
-    location: "Palwal",
+    slug: "nitrogen-auto-gas-changeover",
+    title: "Nitrogen auto gas changeover system with AGAS alarm",
+    location: "Palwal · Delhi NCR",
     category: "gas-pipeline",
-    date: "2025-09",
-    description: "Copper pipeline with a 5+5 manifold feeding 12 cutting stations, pressure-tested and commissioned.",
-    images: [],
-    sample: true,
+    date: "2026-11",
+    description:
+      "Stainless steel dual-cylinder nitrogen auto-changeover manifold with contact pressure gauges, vent valves and wall-mounted Auto Gas Alarm System (AGAS).",
+    images: ["/images/projects/nitrogen-auto-changeover-alarm.jpg"],
   },
   {
-    slug: "auto-workshop-compressor",
-    title: "Compressor and air line for an auto workshop",
-    location: "Hodal",
-    category: "compressor",
-    date: "2025-07",
-    description: "7.5 HP reciprocating compressor, 300 L receiver and a PU air line with six quick-coupler drop points.",
-    images: [],
-    sample: true,
-  },
-  {
-    slug: "factory-screw-compressor",
-    title: "Screw compressor with dryer for a factory",
-    location: "Faridabad",
-    category: "compressor",
-    date: "2025-05",
-    description: "22 kW screw compressor with a refrigerated dryer and an aluminium ring main across the shop floor.",
-    images: [],
-    sample: true,
-  },
-  {
-    slug: "packaging-line-pneumatics",
-    title: "Pneumatic fittings for a packaging line",
-    location: "Ballabgarh",
-    category: "pneumatic",
-    date: "2025-03",
-    description: "Bulk supply of push-in fittings, FRL units and solenoid valves for a new packaging machine line.",
-    images: [],
-    sample: true,
-  },
-  {
-    slug: "hospital-gas-manifold",
-    title: "Gas manifold room for a clinic",
-    location: "Hathin",
+    slug: "co2-auto-gas-changeover",
+    title: "CO₂ auto gas changeover manifold system",
+    location: "Palwal · Delhi NCR",
     category: "gas-pipeline",
-    date: "2024-12",
-    description: "Manifold room and copper pipeline to ward outlets, with regulators and leak testing.",
-    images: [],
-    sample: true,
+    date: "2026-10",
+    description:
+      "Wall-mounted stainless steel CO₂ automatic changeover manifold with dual inlet shut-off valves, three pressure gauges and center safety relief valve.",
+    images: [
+      "/images/projects/co2-auto-changeover-front.jpg",
+      "/images/projects/co2-auto-changeover-angle.jpg",
+    ],
   },
   {
-    slug: "tyre-shop-tools",
-    title: "Air tools for a tyre shop",
-    location: "Palwal",
+    slug: "robotic-welding-cell-setup",
+    title: "Robotic welding cell with safety enclosure & gas supply",
+    location: "Faridabad · Delhi NCR",
+    category: "gas-pipeline",
+    date: "2026-09",
+    description:
+      "Yaskawa robotic welding station on an elevated steel platform with polycarbonate safety enclosure, dual clamping fixtures and overhead fume extraction.",
+    images: ["/images/projects/robotic-welding-cell.jpg"],
+  },
+  {
+    slug: "industrial-ss-cleaning-tank",
+    title: "Stainless steel industrial process & cleaning unit",
+    location: "Palwal · Delhi NCR",
     category: "pneumatic",
-    date: "2024-10",
-    description: "Impact wrenches, an inflator gun and a hose reel set up with a budget compressor package.",
-    images: [],
-    sample: true,
+    date: "2026-08",
+    description:
+      "Custom fabricated stainless steel industrial chamber with dual push-button control stations and heavy-duty lid assembly, tested and packed for dispatch.",
+    images: ["/images/projects/stainless-cleaning-unit.jpg"],
   },
 ];
